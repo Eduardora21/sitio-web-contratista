@@ -1,0 +1,61 @@
+/* ==========================
+   admin-styles.css
+   Estilos personalizados para el panel administrativo
+   ========================== */
+
+/* Estilo general del body */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Sidebar lateral */
+.sidebar {
+    background: #212529;              /* Fondo oscuro */
+    min-height: 100vh;                /* Altura completa de la ventana */
+    box-shadow: 4px 0 10px rgba(0,0,0,0.1); /* Sombra lateral */
+}
+
+/* Links dentro del sidebar */
+.sidebar .nav-link {
+    color: #ced4da;                   /* Color gris claro */
+    padding: 1rem 1.5rem;             /* Espaciado interno */
+    transition: all 0.3s;             /* Animación suave */
+    border-left: 4px solid transparent; /* Línea lateral invisible por defecto */
+}
+
+/* Hover y estado activo de los links */
+.sidebar .nav-link:hover, 
+.sidebar .nav-link.active {
+    background: #2c3136;              /* Fondo más oscuro */
+    color: #ffc107;                   /* Texto amarillo */
+    border-left: 4px solid #ffc107;   /* Línea lateral amarilla */
+}
+
+/* Contenido principal */
+.main-content {
+    padding: 2rem;
+}
+
+/* Contenedor de tablas */
+.table-container {
+    background: white;
+    border-radius: 15px;              /* Bordes redondeados */
+    padding: 1.5rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05); /* Sombra ligera */
+}
+
+/* Vista previa de imágenes pequeñas */
+.img-preview-sm {
+    width: 80px;
+    height: 60px;
+    object-fit: cover;                /* Ajusta imagen sin deformar */
+    border-radius: 8px;               /* Bordes redondeados */
+}
+
+/* Botón amarillo personalizado */
+.btn-warning {
+    background-color: #ffc107;        /* Amarillo Bootstrap */
+    border: none;
+    color: #212529;                   /* Texto oscuro */
+}
